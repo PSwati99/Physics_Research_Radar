@@ -1,7 +1,7 @@
 {
  "date": "2026-11-23",
  "period": "2026-11-16 to 2026-11-23",
- "total": 187,
+ "total": 188,
  "topic_order": [
   "Spin Ice & Frustrated Magnetism",
   "Spin Glass & Disordered Magnetism",
@@ -349,6 +349,24 @@
     "featured": false
    },
    {
+    "id": "doi:10.1103/cwsw-s38c",
+    "title": "Thermal Hall signatures of distinct Schwinger-Boson flux sectors on the honeycomb lattice",
+    "authors": "Daiki Sasamoto",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/cwsw-s38c",
+    "published": "2026-11-23",
+    "score": 14,
+    "matched": [
+     "thermal hall",
+     "honeycomb lattice"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
     "id": "arxiv:2611.27234",
     "title": "Tailoring Phonon Transport in Bi-based Quaternary Half-Heusler alloys for Thermoelectric Applications",
     "authors": "Supriya Ghosal, Sayan Paul, Swapan K. Pati",
@@ -578,25 +596,6 @@
      "frustrat",
      "frozen",
      "thermal conductivity"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "doi:10.1103/29fz-drwb",
-    "title": "Probing temperature-induced Lifshitz transition in ZrTe 5 via broadband photothermoelectric response",
-    "authors": "Hong-Tao Jiang, Yong Zhang, Ming-Hui Gao, Qi-Xun Wen, Yue-Peng Dai, Cheng-Hao Yin, Yang-Yang Lv, Jian Zhou, Shu-Hua Yao, Y. B. Chen, Yan-Feng Chen",
-    "abstract": "The transition metal pentatelluride ZrTe5 has attracted much interest recently because of its unique topological properties, significant thermoelectric properties, and rich topological phase transitions driven by external stimuli (such as temperature, electromagnetic radiation, and magnetic field). Herein, we systematically investigated the temperature-dependent photothermoelectric (PTE) response of high-quality ZrTe5 crystals. The ZrTe5 crystal exhibits a broadband photoresponse from 405 nm to 1550 nm. Although the magnitude of the PTE response decreases with increasing wavelength, its temperature-dependent evolution remains nearly identical across the investigated spectral range. Remarkably, upon cooling, the photovoltage of ZrTe5 changes from positive to negative around 135 K for all investigated wavelengths, coinciding with the sign reversal of the Seebeck coefficient at the similar temperature. Temperature-dependent optical measurements further show that the refractive index and extinction coefficient are nearly temperature independent, ruling out changes in the optical constants as the origin of the photovoltage reversal. Taking the electronic band structure and shallow electronic doping of ZrTe5 into account, the sign reversal of the Seebeck coefficient at around 135 K can be quantitatively rationalized within the framework of Boltzmann transport theory. These results not only demonstrate the promising potential of ZrTe5 for broadband uncooled photodetection, but also show that the temperature-dependent PTE response can serve as a noncontact optical probe for tracking Lifshitz-transition-related electronic evolution in quantum materials.",
-    "source": "Physical Review Applied",
-    "category": "",
-    "kind": "journal",
-    "url": "https://doi.org/10.1103/29fz-drwb",
-    "published": "2026-11-20",
-    "score": 7,
-    "matched": [
-     "thermoelectric",
-     "topological",
-     "quantum material"
     ],
     "watched": [],
     "featured": false
@@ -843,6 +842,25 @@
     "featured": false
    },
    {
+    "id": "doi:10.1103/czv6-sd6f",
+    "title": "Interface-controlled spin-orbit torques in rare-earth synthetic ferrimagnets probed by Sagnac magneto-optics and harmonic Hall measurements",
+    "authors": "K Akilan, Koral Aykin, Jose-Luis Ampuero, Apurba Maji, Laurent Badie, Stephane Mangin, S\u00e9bastien Petit-Watelot, Michel Hehn, Andrew D. Kent, J. -Carlos Rojas-S\u00e1nchez",
+    "abstract": "",
+    "source": "Physical Review Applied",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/czv6-sd6f",
+    "published": "2026-11-23",
+    "score": 14,
+    "matched": [
+     "spin-orbit torque",
+     "spin-orbit",
+     "rare-earth"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
     "id": "doi:10.1103/x7xc-1m98",
     "title": "Built-in electric field modulation of spontaneous magnetism and thermospin transport in boron-nitrogen\u2013doped zigzag graphene nanoribbons",
     "authors": "Ma Luo, Yiyi Xie, Xinxiu Wu",
@@ -1005,28 +1023,6 @@
      "heterostructure",
      "interfacial",
      "magnetization"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "arxiv:2611.20491",
-    "title": "Rashba Effect and Type-III Broken-Gap Band Alignment in MoTe$_2$/HfS$_2$ van der Waals Heterostructures for Tunnel Field-Effect Transistors",
-    "authors": "Daniel S. Lopes, Bruno P. e Silva, Diego R. da Costa, Alexandre C. Dias, Rodrigo G. Amorim, Teldo A. S. Pereira, Jeanlex S. de Sousa",
-    "abstract": "Two-dimensional van der Waals heterostructures (vdWHs) based on transition metal dichalcogenides (TMDs) have emerged as promising platforms for next-generation low-power electronics and spintronics. Here, we investigate the structural, electronic, and spin properties of MoTe$_2$/HfS$_2$ vdWHs using first-principles density functional theory calculations. Our results reveal an intrinsic type-III (broken-gap) band alignment, making this heterostructure highly attractive for tunnel field-effect transistor (TFET) applications. In addition, inversion-symmetry breaking at the interface, combined with strong spin-orbit coupling, induces a pronounced Rashba spin splitting around the $\u0393$ point, accompanied by characteristic helical spin textures. We further show that external vertical electric fields, twist engineering, and both out-of-plane and in-plane strain provide efficient means to tune the band alignment, charge transfer, and Rashba parameters. In particular, electric fields and mechanical strain can drive reversible transitions between type-II and type-III band alignments while simultaneously modifying the Rashba spin texture and the band-to-band tunneling (BTBT) window. The twisted heterostructure with $\u03b8= 21.79^\\circ$ exhibits similar tunability, including strain-induced transitions between distinct band-alignment regimes. These findings establish MoTe$_2$/HfS$_2$ vdWHs as versatile multifunctional platforms combining electrically tunable Rashba spin splitting with controllable type-II/type-III band alignment, offering promising opportunities for next-generation TFETs and spintronic devices.",
-    "source": "arXiv",
-    "category": "cond-mat.mtrl-sci",
-    "kind": "arxiv",
-    "url": "https://arxiv.org/abs/2611.20491v1",
-    "published": "2026-11-16",
-    "score": 13,
-    "matched": [
-     "spintronic",
-     "spin-orbit",
-     "heterostructure",
-     "strain",
-     "first-principles",
-     "density functional"
     ],
     "watched": [],
     "featured": false
@@ -1466,6 +1462,26 @@
      "specific heat",
      "magnetization",
      "rare-earth"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1088/1361-648x/aec5ad",
+    "title": "Engineering micro-disorder for macro-performance in magnetic nanoparticles",
+    "authors": "Jonathan Leliaert, Elizabeth M Jefremovas",
+    "abstract": "Spin disorder, inherent to magnetic nanoparticles, has traditionally been regarded as a detrimental feature, with materials-engineering efforts largely focused on producing \u201cperfect particles\u201d containing as few defects as possible. Alongside this race for perfection, an alternative approach has recently emerged within the magnetic nanoparticle community, which reconceptualizes magnetic disorder as an \u201cugly duckling\u201d. This new trend aims to transform intraparticle spin disorder from an elusive variable into an engineerable design parameter, harnessing the functional opportunities that the spin disorder paradigm is awaiting to unlock. Yet, to move this paradigm forward, advances in both theoretical and experimental endpoints are required. In this Perspective, we review the state of the art and identify the theoretical and experimental handles required to push the paradigm of intraparticle spin disorder forward. We highlight the combination of micromagnetic modelling and polarized small-angle neutron scattering as a particularly powerful methodology helping to establishing quantitative relationships between particle structure and intra-particle magnetisation textures. A detailed understanding of how the particle structure determines its intraparticle magnetic texture is the first step towards unlocking the macroscopic functionality of spin disorder, outlining promising future directions for disorder engineering in magnetic nanoparticles.",
+    "source": "Journal of Physics: Condensed Matter",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1088/1361-648x/aec5ad",
+    "published": "2026-11-23",
+    "score": 12,
+    "matched": [
+     "neutron scattering",
+     "small-angle neutron",
+     "modelling",
+     "micromagnetic"
     ],
     "watched": [],
     "featured": false

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
  "period": "2026-12-01 to 2026-12-08",
- "total": 225,
+ "total": 228,
  "topic_order": [
   "Spin Ice & Frustrated Magnetism",
   "Spin Glass & Disordered Magnetism",
@@ -254,6 +254,24 @@
     "featured": false
    },
    {
+    "id": "arxiv:2612.09632",
+    "title": "Beyond Energy Minimization: Harnessing Oscillator Ising Machines for Reusable Solution Portfolios in Frustrated Systems",
+    "authors": "\u00d6mer \u00d6nder, Ayd\u0131n Cem Keser",
+    "abstract": "Energy minimization alone is often inadequate in frustrated physical systems and biological and social networks, where equally competitive configurations can satisfy different sets of interactions. When future priorities are unknown, a single solution commits to a particular compromise, whereas a diverse portfolio permits selection without renewed optimization. Oscillator Ising machines offer a physics-based alternative to digital optimization, where collective rearrangements emerge naturally from continuous phase dynamics rather than explicitly constructed collective updates. We investigate whether this mechanism facilitates portfolio generation using defect-healed selective oscillator annealing in planted-block and flock models and six empirical political and biological networks. Oscillator annealing approaches or matches cluster-based optimization, reducing best-found disagreement by up to 43% relative to single-spin Metropolis-Hastings (MH). Beyond energy minimization, we distinguish two complementary tasks: discovering distinct low-energy regions and inexpensively generating additional configurations within them. On epidermal growth factor receptor (EGFR) and macrophage regulatory networks, oscillator annealing produces 3,600 distinct configurations each at the common best-observed cost, compared with 62 and two for MH. In macrophage, we identify at least 1,205 distinct equal-energy regions inaccessible from archived MH solutions through zero-energy single-spin flips. Neutral exploration cheaply enlarges MH portfolios, but even a tenfold increase in its exploration budget fails to match the utility of equally sized oscillator portfolios. Our findings motivate combining collective landscape exploration with inexpensive proliferation of competitive configurations for reusable solution portfolios in analog and neuromorphic computing.",
+    "source": "arXiv",
+    "category": "cond-mat.dis-nn",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.09632v1",
+    "published": "2026-12-06",
+    "score": 8,
+    "matched": [
+     "frustrat",
+     "metropolis"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
     "id": "arxiv:2612.04487",
     "title": "Fermion-Monopole Scattering: From Instantons to Rotor and Back",
     "authors": "Hao Geng, Zekai Wang",
@@ -482,6 +500,28 @@
      "thermal conductivity",
      "phonon transport",
      "atomic force microscopy",
+     "monte carlo"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.09927",
+    "title": "Non-Equilibrium phonon transport across diamond heterostructure interfaces",
+    "authors": "Jinchen Han, Sangyeop Lee",
+    "abstract": "Diamond is increasingly integrated into electronic devices as a heat spreader owing to its ultra-high thermal conductivity, yet the contribution of non-equilibrium phonons near diamond interfaces to the interfacial thermal resistance remains poorly understood, particularly in light of the strong momentum-conserving Normal scattering in diamond. Here, using a kinetic Monte Carlo method, we solve the Peierls-Boltzmann transport equation with the Callaway scattering model for interfaces between diamond and Si, GaN, Al, and Ge. We find that the non-equilibrium thermal resistance accounts for approximately 40-65% of the total interfacial thermal resistance across the four interfaces. Compared with other interfaces involving cubic insulators and metals, diamond interfaces exhibit some of the largest dimensionless non-equilibrium thermal resistances, arising from the exceptionally high Debye temperature of diamond. Except at the Al-diamond interface, where phonon non-equilibrium in Al relaxes within approximately 20 nm of the interface, this non-equilibrium thermal resistance resides predominantly in the non-diamond lead. Consequently, replacing the Si substrate in Si-Si and GaN-Si structures with a diamond substrate increases the non-equilibrium thermal resistance in the Si and GaN leads by factors of approximately 4 and 3, respectively. Furthermore, the strong interfacial non-equilibrium masks the effect of Normal scattering, such that the Callaway model and the relaxation time approximation yield interfacial thermal resistances that agree to within 10%. These results highlight interface-induced phonon non-equilibrium as a critical consideration in the thermal management of diamond-integrated devices.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.09927v1",
+    "published": "2026-12-06",
+    "score": 21,
+    "matched": [
+     "thermal conductivity",
+     "phonon transport",
+     "non-equilibrium",
+     "heterostructure",
+     "interfacial",
      "monte carlo"
     ],
     "watched": [],
@@ -788,25 +828,6 @@
     ],
     "watched": [],
     "featured": false
-   },
-   {
-    "id": "doi:10.1038/s41467-026-79732-x",
-    "title": "Author Correction: Temperature adaptive self-regenerating ionic thermoelectric cycles for time domain thermal energy harvesting",
-    "authors": "Qikai Li, Mao Yu, Chunlin Pang, Xinya Wu, Shuaihua Wang, Huan Li, Yupeng Wang, Weishu Liu, Shien-Ping Feng",
-    "abstract": "In the version of this article initially published, there were minor numerical, transcription and calculation inconsistencies. In the first paragraph of the Results, the concentration-ratio definition was corrected from \u201c C [I 3 \u2212 ]/ C [I 3 \u2212 ]\u201d to \u201c C [I 3 \u2212 ]/ C [I \u2212 ].\u201d In Fig. 1i, and the third and fifth paragraphs of the Results, a Q Transfer value of \u201c6.76 C\u201d now replaces \u201c6.74 C\u201d and \u201c6.67 C.\u201d In the first paragraph of the \u201cEnhancing device thermopower and stability with hydrogel matrix\u201d section, the temperature coefficient of I 3 \u2212 /I \u2212 was corrected from \u22120.6 to \u22121.13 mV K \u22121 to +0.6 to +1.13 mV K \u22121 , and that of Fe(CN) 6 3\u2212 /Fe(CN) 6 4\u2212 from +1.3 to \u22121.3 mV K \u22121 , with associated changes in Fig. 3d. In the fourth paragraph of the \u201cEnhancing device thermopower and stability with hydrogel matrix\u201d section, the relative Carnot efficiencies at 50% and 70% heat recuperation were corrected from \u201c6.36% and 8.39%\u201d to \u201c6.33% and 8.36%,\u201d respectively, while in the last paragraph of the Results, for 70% heat recuperation, \u201c8.36%\u201d now replaces \u201c8.39%.\u201d The low-temperature condition in the Fig. 4i legend was corrected from \u201c\u221215 \u00b0C\u201d to \u201c\u221210 \u00b0C.\u201d In the third paragraph of the \u201cDesigning t-ITC modules for round-the-clock energy harvesting\u201d section, the unit \u201cmA\u201d was added to the reported I sc value of \u201c7.7 mA.\u201d In the bottom two \u03b7 carnot (%) values in Supplementary Table 4, \u201c6.33\u201d and \u201c8.36\u201d now replace \u201c6.28\u201d and \u201c8.39.\u201d The text, figures and Supplementary Table 4 are now updated in the HTML and PDF versions of the article. For comparison, the original figures are available as Supplementary Information accompanying this amendment. Fig. 1 : Mechanism of TASR treatment. Full size image a Schematic illustration of spatial temperature gradient harvesting via the i-TE generator: (i) voltage build-up, (ii) power output, and (iii) rest phases; b Schematic illustration of time-domain temperature gradient harvesting via i-TE cycles: (i) voltage build-up, (ii) power output at high temperature, (iii) voltage build-up, and (iv) power output at low temperature; c Schematic illustration of the unequal electrode potentials of PAM/PVP-Fe(CN) 6 3\u2013 /Fe(CN) 6 4\u2013 and PAM-PVP-I 3 \u2013 /I \u2013 before the start of the regeneration treatment; d \\({E}_{Ag/A{g}^{+}}^{{{I}_{3}}^{-}/{I}^{-}}\\) for the PAM/PVP-I 3 \u2013 /I \u2013 and \\({E}_{Ag/A{g}^{+}}^{Fe{({{{{\\rm{CN}}}}})}_{6}^{3-/4-}}\\) for PAM-PVP- Fe(CN) 6 3\u2013 /Fe(CN) 6 4\u2013 at the start of regeneration treatmen t ( t 0 ); e Schematic illustration of the electrode potential change for PAM/PVP-I 3 \u2013 /I \u2013 and PAM-PVP-Fe(CN) 6 3\u2013 /Fe(CN) 6 4\u2013 a t t = 6 h; f \\({E}_{Ag/A{g}^{+}}^{{{I}_{3}}^{-}/{I}^{-}}\\) for the PAM/PVP-I 3 \u2013 /I \u2013 and \\({E}_{Ag/A{g}^{+}}^{Fe{({{{{\\rm{CN}}}}})}_{6}^{3-/4-}}\\) for PAM-PVP-Fe(CN ) 6 3\u2013 /Fe(CN ) 6 4\u2013 at t = 6 h; g Schematic illustration of the equal electrode potential for PAM-PVP-Fe(CN) 6 3\u2013 /Fe(CN) 6 4\u2013 and PAM/PVP-I 3 \u2013 /I \u2013 at the final state of the regeneration treatmen t ( t end = 12 h); h \\({E}_{Ag/A{g}^{+}}^{{{I}_{3}}^{-}/{I}^{-}}\\) for the PAM/PVP-I 3 \u2013 /I \u2013 and \\({E}_{Ag/A{g}^{+}}^{Fe{({{{{\\rm{CN}}}}})}_{6}^{3-/4-}}\\) for PAM-PVP-Fe(CN) 6 3\u2013 /Fe(CN) 6 4\u2013 at final stage of regeneration trea t ment t end ; i Change in electrode potential and accumulated Q transfer of electrons over treatment time. Fig. 3 : Device performances and stability measurements. Full size image a Schematic structure of the PAM-PVP double network hydrogel matrix; b Schematic structure of the PAM-PVP-I 3 \u2013 /I \u2013 hydrogel; c Raman spectra of PAM- x I 3 \u2013 hydrogels ( x represents concentrations of 0.01 M, 0.05 M, 0.1 M, 0.15 M, and 0.2 M) and UV-VIS spectra of PAM-PVP-I 3 \u2013 /I \u2013 hydrogel with different PVP ratios of 1% to 10%; d Comparison of temperature coefficients \u03b1 of I 3 \u2013 /I \u2013 and Fe(CN) 6 3\u2013 /Fe(CN) 6 4\u2013 solutions (left column) and PAM-PVP-I 3 \u2013 /I \u2013 and PAM-PVP-Fe(CN) 6 3\u2013 /Fe(CN) 6 4\u2013 hydrogels (right column); e Stress\u2013strain curves for PAM, PAM-5% PVP, PAM-5% PVP- Fe(CN) 6 3\u2013 /Fe(CN) 6 4\u2013 , and PAM-5% PVP- I 3 \u2013 /I \u2013 hydrogels, respectively; f Discharging voltage-time curve in one cycle of the t-ITC system with T CR of 35 \u00b0C under T H = 60 \u00b0C and T L = 10 \u00b0C conditions; g Two-hour output energy densities ( E 2h ) during discharging at T H and T L ; h Comparison of energy retention percentages for the t-ITC system with and without PVP addition during 300 cycles; i Relative Carnot efficiency ( \u03b7 r ) plotted against heat recuperation efficiency ( \u03b7 HR ) for the t-ITC system with varying active layer thicknesses.",
-    "source": "Nature Communications",
-    "category": "",
-    "kind": "journal",
-    "url": "https://doi.org/10.1038/s41467-026-79732-x",
-    "published": "2026-12-03",
-    "score": 9,
-    "matched": [
-     "thermoelectric",
-     "temperature gradient",
-     "strain"
-    ],
-    "watched": [],
-    "featured": false
    }
   ],
   "Spintronics & Spin Seebeck Effect": [
@@ -877,6 +898,29 @@
      "magnetic order",
      "antiferromagnet",
      "magnetization"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.09703",
+    "title": "Magnon topology in dice-lattice Kitaev magnets: Flat-band constraints and distinct transverse responses",
+    "authors": "Houlin Li, Zhongfu Hou, Qiang Luo",
+    "abstract": "Flat bands in topological magnon systems have attracted interest, yet their exchange conditions and transport signatures remain less understood. The dice lattice, with inequivalent hub and rim sites, provides a natural setting to investigate both. Using linear spin-wave theory, we study the [111]-polarized dice-lattice $J$--$K$--$\u0393$--$\u0393'$ model and identify five Chern sectors, one hosting a dispersive middle band with Chern number $-3$. A determinant analysis shows that an exactly flat middle band requires normal-hopping or anomalous-pairing cancellation, both enforcing band contacts and precluding spectral isolation. Despite these contacts, hopping cancellation yields a flat band with a well-defined Chern number of $+1$. These two cancellation mechanisms also have distinct transport consequences: pairing cancellation eliminates both thermal Hall and conventional spin Nernst responses, whereas only the latter must vanish upon hopping cancellation. The spin Nernst coefficient touches or crosses zero depending on the exchange path. Our results reveal how lattice interference governs magnon topology, flat-band formation, and transverse heat and spin transport.",
+    "source": "arXiv",
+    "category": "cond-mat.str-el",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.09703v1",
+    "published": "2026-12-06",
+    "score": 30,
+    "matched": [
+     "thermal hall",
+     "spin nernst",
+     "spin transport",
+     "magnon",
+     "kitaev",
+     "topological magnon",
+     "topological"
     ],
     "watched": [],
     "featured": true
@@ -1037,6 +1081,28 @@
     "featured": false
    },
    {
+    "id": "arxiv:2612.10253",
+    "title": "Lattice-Strain-Induced Magnetoresistance from Decohering Quantum Geometry",
+    "authors": "Ping Ma, Yu Miao, Yubo Su, Yongzuo Wang, Yanqing Feng, Ke Li, Xian-Peng Zhang, Wanxiang Feng, Cunxu Gao",
+    "abstract": "Magnetoresistance provides a fundamental probe of the interplay between magnetism and charge transport and underpins modern spintronic technologies. Most anisotropic magnetoresistance effects originate from the coupling of magnetization with charge current, electron spin, or orbital angular momentum. Here, we report a previously unexplored lattice-strain-induced magnetoresistance arising from the coupling between magnetization and a non-magnetic lattice degree of freedom. In epitaxial ferromagnetic Fe85Mn15 and Fe50Co50 films, the magnetoresistance evolves systematically with thickness-dependent lattice strain, while its characteristic angular dependence is determined by the coupling between magnetization and strain, in excellent agreement with phenomenological vector-order theory. Microscopically, we identify decohering quantum geometry as the underlying mechanism, whereby impurity scattering induces quantum decoherence of strain-generated Rashba spin-orbit coupling in the presence of an exchange field. Our results establish lattice strain as a non-magnetic degree of freedom for generating magnetoresistance and reveal a quantum-geometric mechanism that connects lattice deformation, magnetism, and charge transport.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.10253v1",
+    "published": "2026-12-07",
+    "score": 16,
+    "matched": [
+     "spintronic",
+     "magnetoresistance",
+     "spin-orbit",
+     "epitaxial",
+     "strain",
+     "magnetization"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
     "id": "doi:10.1016/j.jmmm.2026.174808",
     "title": "Ru-mediated interlayer coupling in field-induced exchange-biased IrMn/Co/Ru/Py/IrMn heterostructures probed by angular ferromagnetic resonance",
     "authors": "Aldir Antonio de Vasconcellos Neto, Alisson Carlos Krohling, Marcio Solino Pessoa, Marcos Sousa, Paulo Eduardo Narcizo de Souza, Juliana dos Anjos R. dos Santos, Paulo C\u00e9sar Morais, I.L.C. Merino, Liying Liu, Edson Caetano Passamani, Elisa Maria Baggio-Saitovitch",
@@ -1137,6 +1203,25 @@
     "arxiv_id": "2605.21336"
    },
    {
+    "id": "arxiv:2612.09543",
+    "title": "Quantum Metric Length as a Unifying Scale for Dispersionless Magnons",
+    "authors": "Teng-Fei Ying, Benjamin T. Zhou",
+    "abstract": "Magnonic flat-bands have attracted wide recent interest thanks to their potential in unprecedented magnonic applications and fundamental understanding of interacting bosons. However, the role of quantum geometry - an increasingly important concept in understanding interacting fermionic flat-band systems - has hitherto remained largely unknown for dispersionless magnons and bosons in general. Here, we propose a magnonic analog of the quantum metric length (QML) which serves as a unifying length scale that governs the fundamental properties of dispersionless magnons. As a proof of principle, we consider an experimentally realizable Heisenberg chain to demonstrate how the QML controls the boundary localization, hybridization between boundary modes, and coherent transfer time in a completely flat magnon band. Through a combined approach of analytical methods and self-consistent Hartree-Fock theory beyond the linear spin-wave approximation, we further reveal a fundamental scaling law between interaction-induced magnon dispersion and the QML. Our findings establish QML as a unifying scale for dispersionless magnons, which unveils the indispensable role of the quantum metric in interacting bosonic systems. The unique advantage of magnon flat-bands in direct experimental tests of QML concepts is discussed.",
+    "source": "arXiv",
+    "category": "cond-mat.str-el",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.09543v1",
+    "published": "2026-12-06",
+    "score": 13,
+    "matched": [
+     "magnonic",
+     "magnon",
+     "heisenberg chain"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
     "id": "arxiv:2612.00812",
     "title": "Raman Spectroscopy of Layered Metal Chalcophosphates: From Structural Signatures to Quantum Phenomena",
     "authors": "Rahul Rao, Ruth Pachter, Thuc T. Mai, Michael A. Susner",
@@ -1176,65 +1261,6 @@
     ],
     "watched": [],
     "featured": false
-   },
-   {
-    "id": "arxiv:2612.05604",
-    "title": "Longitudinal and transverse excitations of the triangular-lattice Heisenberg antiferromagnet from the quantum to the semiclassical limit",
-    "authors": "I. L. Pomponio, C. J. Gazza, E. A. Ghioldi, A. E. Trumper, L. O. Manuel",
-    "abstract": "The excitation continua of magnetically ordered triangular-lattice Heisenberg antiferromagnets persist even for spin values larger than $S=1/2$ and have been attributed to different mechanisms, such as multimagnon processes or quasi-free spinons. Here we analyze the evolution of the dynamical structure factor of the triangular-lattice Heisenberg antiferromagnet as a function of the spin $S$ within the $1/\\mathcal{N}$-corrected Schwinger-boson theory, where magnons arise as two-spinon bound states and the continuum is made of quasi-free spinon pairs. We separate the structure factor into its purely longitudinal and purely transverse contributions with respect to the local ordered moment, and examine how the semiclassical limit is recovered as $S$ increases. The longitudinal channel exposes a portion of the spinon continuum that is progressively suppressed as the spin increases and shows no Higgs-like mode. In the transverse channels, the bound states converge to the semiclassical magnons, except near the $M$ and $K/2$ points of the Brillouin zone, where the magnon dispersion overlaps with a region of high density of free spinon pair states and splits into two branches. Using the Fierz rearrangement freedom to rewrite the interaction, we show that the high-density region can be shifted away from the magnon poles. This allows us to fit the magnetic spectrum of the nearly isotropic $S=5/2$ triangular-lattice antiferromagnet K$_2$Mn(SeO$_3$)$_2$. The Schwinger-boson theory reproduces both the magnon bands and the continuum as well as nonlinear spin-wave theory does, which raises the question of the nature of the magnetic excitations of this compound.",
-    "source": "arXiv",
-    "category": "cond-mat.str-el",
-    "kind": "arxiv",
-    "url": "https://arxiv.org/abs/2612.05604v1",
-    "published": "2026-12-03",
-    "score": 12,
-    "matched": [
-     "spinon",
-     "magnon",
-     "antiferromagnet",
-     "magnetic excitation"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "arxiv:2612.06176",
-    "title": "Amplifying propagating magnons with inverted magnetization",
-    "authors": "Sanchar Sharma, Artim L. Bassant, Rembert A. Duine",
-    "abstract": "To detect weak signals of magnons, they have to be amplified to rise above the noise floor of a detector. We propose to amplify propagating magnons in a waveguide using an inverted nanomagnet, whose magnetization is stabilized antiparallel to the applied field by a spin current. The negative-energy excitations around the inverted magnetization are called antimagnons. The coupling of magnons and antimagnons leads to amplification of magnons propagating through the nanomagnet. We derive the Heisenberg-Langevin equations of motion for this open quantum system. We find that the gain rises as the spin current is lowered towards the instability of the nanomagnet. The gain--bandwidth product is set by the antimagnon decay rate into the waveguide. The thermal noise of the waveguide is amplified together with the signal, and additionally, the antimagnons add noise that grows with the gain. Compared to a bare detector with a finite noise floor, the signal-to-noise ratio (SNR) improves when the detector noise exceeds the noise added by the antimagnons. For illustrative parameters at room temperature, the gain reaches several thousand, and the SNR improves for detectors with a noise above $\\sim 5000$ magnons.",
-    "source": "arXiv",
-    "category": "cond-mat.mes-hall",
-    "kind": "arxiv",
-    "url": "https://arxiv.org/abs/2612.06176v1",
-    "published": "2026-12-03",
-    "score": 11,
-    "matched": [
-     "spin current",
-     "magnon",
-     "magnetization"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "doi:10.1103/54z6-2brt",
-    "title": "Coherent control of domain-wall transport in an ultracold Bose gas",
-    "authors": "O. Farion, M. Pourzand, J. M. McGuirk",
-    "abstract": "Domain walls are carriers of spin transport whose controlled manipulation underlies a wide range of spintronic and information-processing technologies. Here we demonstrate tunable domain-wall transport in a weakly interacting nondegenerate ultracold Bose gas. We initialize a three-domain pseudo-spin-1/2 texture and observe spontaneous propagation of long-lived domain walls driven by exchange-mediated spin currents. By varying the orientation of the spin domains, we control the balance of spin currents across the walls and thereby tune their trajectories, including reversals of the initial direction of motion. Measurements reveal a crossover from an exchange-stabilized regime, in which coherent spin-exchange collisions suppress wall motion, to a diffusion-dominated regime characterized by rapid transport at thermal velocities. Numerical solutions of a quantum Boltzmann equation reproduce the observed dynamics and identify transverse phase gradients as an important control parameter governing domain-wall propagation. These results establish coherence and phase engineering as tools for programming spin transport in ultracold gases and provide a route toward controllable domain-wall dynamics in atomtronic systems.",
-    "source": "Physical Review Letters",
-    "category": "",
-    "kind": "journal",
-    "url": "https://doi.org/10.1103/54z6-2brt",
-    "published": "2026-12-03",
-    "score": 11,
-    "matched": [
-     "spintronic",
-     "spin current",
-     "spin transport"
-    ],
-    "watched": [],
-    "featured": false,
-    "arxiv_id": "2608.07840"
    }
   ],
   "Magnetic Interfaces & YIG/Pt": [
@@ -1456,6 +1482,28 @@
     "featured": false
    },
    {
+    "id": "arxiv:2612.09455",
+    "title": "Hidden Multicritical Scaling and Fast-to-Slow Quench Crossover in Antisymmetric Quantum Phase Transitions",
+    "authors": "Kaiyucan Cao, Jian Wang",
+    "abstract": "Quenching across a continuous phase transition generates topological defects governed by the Kibble-Zurek mechanism (KZM) at slow rates and universal saturation plateaus at fast rates, yet how these paradigms operate at chiral multicritical points with asymmetric dispersions remains unclear. Here we investigate the quench dynamics of one-dimensional quantum spin chains with Dzyaloshinsky-Moriya or three-spin interactions across triple-critical points, where the single-quasiparticle spectrum exhibits direction-dependent dynamical exponents $z_+ = 1$ ($k \\to 0^+$) and $z_- = 3$ ($k \\to 0^-$). Because a spatially uniform ramp excites quasiparticles exclusively in $(k, -k)$ pairs, the odd-parity spectral shifts cancel in the accessible pair-excitation gap, yielding a paired dynamical exponent $z_{\\mathrm{paired}} = 1$. Consequently, the pair-production probability and defect density are insensitive to the $z_- = 3$ soft mode, exhibiting conventional scaling in both the slow-quench regime ($n_d \\propto \u03c4_Q^{-1/2}$) and the fast-quench plateau regime ($n_d \\propto \u03bb_i$, with initial quench depth $\u03bb_i$). In contrast, the underlying single-particle asymmetry is exposed by the branch-resolved energy densities $\\mathcal{E}_\\pm$, which obey $\\mathcal{E}_\\pm \\propto \u03c4_Q^{-(1+z_\\pm)/2}$ ($\\mathcal{E}_+ \\propto \u03c4_Q^{-1}$, $\\mathcal{E}_- \\propto \u03c4_Q^{-2}$) in slow quenches and $\\mathcal{E}_\\pm \\propto \u03bb_i^{1+z_\\pm}$ ($\\mathcal{E}_+ \\propto \u03bb_i^2$, $\\mathcal{E}_- \\propto \u03bb_i^4$) in fast quenches. Our results establish a general mechanism decoupling pair-governed state production from branch-resolved energy scaling across both slow and fast quenches.",
+    "source": "arXiv",
+    "category": "cond-mat.stat-mech",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.09455v1",
+    "published": "2026-12-06",
+    "score": 23,
+    "matched": [
+     "kibble-zurek",
+     "quench",
+     "quantum spin chain",
+     "spin chain",
+     "quantum phase transition",
+     "topological"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
     "id": "arxiv:2612.03405",
     "title": "First-Principles Strong-Field Large-Amplitude Real-Time Electron Dynamics",
     "authors": "Shuo-Yi Hu, Bing Gu",
@@ -1496,6 +1544,29 @@
      "quantum critical",
      "quasi-one-dimensional",
      "antiferromagnet"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.09191",
+    "title": "Correlated electronic structure of K$_2$Cr$_3$As$_3$",
+    "authors": "Changming Yue, Francesco Petocchi, Shintaro Takayoshi, Thierry Giamarchi, Philipp Werner",
+    "abstract": "K$_2$Cr$_3$As$_3$ is a quasi-one-dimensional spin-triplet superconductor that has recently attracted renewed attention following phase-sensitive experiments and photoemission studies. Standard approaches based on density functional theory and the random phase approximation fail to account for the electronic structure revealed by photoemission spectroscopy. Here, we combine an {\\it ab initio} analysis of a five-orbital extended Hubbard model with a minimal two-orbital chain model to elucidate key features of the Fermi surface and the power-law suppression of low-energy spectral weight. By comparing dynamical mean-field theory (DMFT) and extended dynamical mean-field theory (EDMFT), we demonstrate that only EDMFT, which incorporates nonlocal Coulomb interactions, correctly reproduces the observed Fermi-surface sheets. The two-orbital model derived from the EDMFT results provides an approximate realization of an SU(4) Hubbard chain and is investigated using density-matrix renormalization group (DMRG) calculations and analytical methods. While the model with {\\it ab initio} inspired local interactions yields nearly gapless Tomonaga-Luttinger-liquid behavior, it fails to reproduce the experimentally observed linear suppression of the density of states near the Fermi energy. Both the (E)DMFT and DMRG results point to a crucial role of nonlocal interactions between Cr $d$ electrons in extended molecular orbitals.",
+    "source": "arXiv",
+    "category": "cond-mat.str-el",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.09191v1",
+    "published": "2026-12-05",
+    "score": 21,
+    "matched": [
+     "tomonaga-luttinger",
+     "hubbard model",
+     "quasi-one-dimensional",
+     "correlated electron",
+     "dmrg",
+     "ab initio",
+     "density functional"
     ],
     "watched": [],
     "featured": false
@@ -1681,48 +1752,34 @@
     ],
     "watched": [],
     "featured": false
-   },
-   {
-    "id": "arxiv:2612.04503",
-    "title": "Two-dimensional Coherent Spectroscopy of Composite Collective Excitations",
-    "authors": "B. Demazure, G. S. Uhrig, B. Normand",
-    "abstract": "Two-dimensional coherent spectroscopy (2DCS) offers a uniquely powerful means of unlocking the nonlinear response of a system. One route to the ultrafast control of collective excitations in quantum materials is by coherent THz driving of lattice modes (phonons), whose intrinsic coupling to the electronic and magnetic degrees of freedom creates hybridized composite excitations. Focusing on phonon-driven nonequilibrium quantum magnetism, we show that the composite nature of these nonlinear ``magnetophononic'' excitations is reflected in 2DCS spectra by the presence of diagonal streak features. Their origin lies in decomposition of such excitations into their elementary constituents, which are available over a continuous range of energies. To stress the ubiquity of 2DCS streaks as the fingerprint of intrinsic continuum dynamics, which goes far beyond conventional disorder interpretations, we compute 2DCS spectra for the spin-Peierls chain material CuGeO$_3$.",
-    "source": "arXiv",
-    "category": "cond-mat.str-el",
-    "kind": "arxiv",
-    "url": "https://arxiv.org/abs/2612.04503v2",
-    "published": "2026-12-02",
-    "score": 14,
-    "matched": [
-     "nonequilibrium",
-     "quantum magnetism",
-     "quantum magnet",
-     "quantum material"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "arxiv:2612.04256",
-    "title": "Disentanglement speed in disordered spin chains under single-site measurements",
-    "authors": "Lan Mi, Madhumita Sarkar, Ralph Jason Costales, Sougato Bose, Roopayan Ghosh",
-    "abstract": "Local quantum measurements offer a way to intervene in many-body dynamics without modifying the Hamiltonian. We study a disordered Heisenberg chain in which a single edge spin is repeatedly subjected to nonselective projective measurements in the $X$ or $Z$ basis, and compare each monitored evolution with a matched unmeasured one. The measurements suppress the half-chain logarithmic negativity and we ask how fast this disentanglement proceeds. We find that the speed of disentanglement depends nonmonotonically on the measurement interval: it is slowest for very frequent measurements, which approach a local Zeno limit, and is maximal at an intermediate interval that scales inversely with disorder and is set by local energy scales at the measured site, while its effect on entanglement is controlled by the many-body dynamics. Disorder confines the disturbance near the measured spin, where its local imprint grows even as the suppression of entanglement across the chain weakens. $X$-basis measurements, which are incompatible with the conserved magnetization, suppress entanglement more strongly than Z-basis measurements, particularly for infrequent measurements. A spectral analysis of the one-cycle measurement channel accounts for the Zeno limit, the scaling of the optimal interval and the basis dependence. Our results establish single-site measurements as a controllable, physical intervention for probing how quantum coherence at one site shapes entanglement in disordered many-body systems.",
-    "source": "arXiv",
-    "category": "cond-mat.dis-nn",
-    "kind": "arxiv",
-    "url": "https://arxiv.org/abs/2612.04256v1",
-    "published": "2026-12-02",
-    "score": 14,
-    "matched": [
-     "spin chain",
-     "heisenberg chain",
-     "magnetization"
-    ],
-    "watched": [],
-    "featured": false
    }
   ],
   "Neutron Scattering Techniques": [
+   {
+    "id": "arxiv:2612.08919",
+    "title": "Noncollinear spin order, field-induced transitions, and short-range correlations in Cu4SO4(OH)6",
+    "authors": "Oleksandr Prokhnenko, Koji Kaneko, Chihiro Tabata, Mitsuru Akaki, Chanhyeon Lee, Takayoshi Yamanaka, Hironori Sakai, Yusuke Hirose, Alsu Gazizulina, Yoshifumi Tokiwa, Yoshinori Haga, Motoi Kimata, Masaki Fujita, Hiroyuki Nojiri, Lawrence M. Anovitz, Andrey Podlesnyak",
+    "abstract": "We report a comprehensive study of spin-1/2 quantum magnet brochantite, Cu4SO4(OH)6, combining high-field thermodynamic measurements, polarized neutron diffraction, inelastic neutron scattering, and nuclear magnetic resonance spectroscopy. Using bulk magnetization and specific heat measurements we construct the magnetic H-T phase diagram for magnetic fields applied along main crystallographic directions up to 24.1 T. Polarized neutron diffraction reveals a noncollinear magnetic ground state confined to the ab plane. A field-induced transition is observed for magnetic fields in the ab plane whose critical field and character evolve continuously with field direction in the ab plane. While the transition for H||b might be a spin-flop-like transition, the one for H||a resembles the short-range correlated state above TN, suggesting a magnetic configuration related to the quasi-two-dimensional correlations in the bc planes. The experimental results demonstrate that the ground-state and field-induced phases cannot be explained by a simple XXZ model with a single dominant exchange interaction and that weaker interchain and anisotropic interactions have to be taken into account. Our work establishes brochantite as a low-symmetry Cu-based quantum magnet with noncollinear order and complex field-induced behavior.",
+    "source": "arXiv",
+    "category": "cond-mat.str-el",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.08919v1",
+    "published": "2026-12-05",
+    "score": 30,
+    "matched": [
+     "quantum magnet",
+     "exchange interaction",
+     "quasi-two-dimensional",
+     "inelastic neutron",
+     "neutron scattering",
+     "neutron diffraction",
+     "polarized neutron",
+     "specific heat",
+     "magnetization"
+    ],
+    "watched": [],
+    "featured": true
+   },
    {
     "id": "arxiv:2612.01477",
     "title": "Origin of magnetoelectricity in a multiferroic oxide with spin liquid-like correlations",
@@ -1840,6 +1897,24 @@
     "matched": [
      "inelastic neutron",
      "neutron scattering"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.09264",
+    "title": "Optimization of Beam Veto Hodoscope Segments for the J-PARC E45 Experiment",
+    "authors": "Jae Jin Lee, Jun Hyung Park, Philip L. Cole, Hiroyuki Sako, Shin Hyung Kim, for the J-PARC E45 Collaboration",
+    "abstract": "An online beam-veto trigger was developed for the J-PARC E45 experiment to reject incident beam particles that pass through the experimental target without interacting. The system consists of three segmented hodoscopes, and non-interacting beam events are identified from the combination of hit segments in the three detectors using a three-dimensional (3-D) matrix trigger. At an incident beam intensity of approximately $10^6$ particles per spill, with a 4.24-s spill cycle and a 2-s flat top, high detection efficiency and stable high-rate response of each hodoscope segment are essential. This study focuses on the optimization of a beam-veto hodoscope segment constructed from a $2 \\times 10 \\times 140$ mm$^3$ EJ-212 plastic scintillator with an embedded wavelength-shifting fiber and silicon photomultiplier (SiPM) readout. The segment performance was evaluated using beta rays from a $^{90}$Sr source, selected by the coincidence of two 2-mm-thick trigger counters. Geant4 simulations showed that the energy deposited by the selected beta rays is comparable to that expected from 1-GeV/$c$ pions, supporting their use as a proxy for the segment characterization. The SiPM bias voltage and discriminator threshold were jointly optimized using the measured photoelectron yield and dark-count rate. At the adopted operating conditions of 56 V and a 2.5-photoelectron threshold, the segment achieved a detection efficiency of $99.453^{+0.073}_{-0.083}\\%$. The mean response remained stable within 1.2% under LED-driven pulsed loading up to 500 kHz. Incorporating the measured segment efficiency into a full-setup simulation yielded a projected beam-veto efficiency of 97.72% for the 3-D matrix trigger, with a reaction-event over-veto fraction of 1.1%.",
+    "source": "arXiv",
+    "category": "physics.ins-det",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.09264v1",
+    "published": "2026-12-06",
+    "score": 8,
+    "matched": [
+     "j-parc",
+     "scintillator"
     ],
     "watched": [],
     "featured": false
@@ -2563,6 +2638,25 @@
     "featured": false
    },
    {
+    "id": "arxiv:2612.08792",
+    "title": "Accelerated Monte Carlo simulation of gamma and neutron backgrounds in liquid xenon detectors with Geant4",
+    "authors": "A. P. Colijn",
+    "abstract": "Estimating the background from radioactivity in the materials of a large liquid xenon detector with a standard Monte Carlo simulation needs about a billion decays per isotope and component, because few particles reach the inner fiducial volume. We present fastmc, a C++ library that adds to any Geant4 application the variance reduction method of our earlier paper: each photon is forced to the fiducial volume, to interact there with a deposit inside the energy window, and to escape, and the probabilities of these steps are kept as a weight. The library combines this kernel with an unbiased Geant4 simulation of the scatters in the passive materials around the xenon, extends it to neutrons, and handles decays with several particles, such as $^{60}$Co. In a detector of XENONnT size with a titanium cryostat and a water shield, the rates of single- and double-site events agree with standard Geant4 for 2.6 MeV gamma rays, $^{60}$Co and neutrons of 2 to 10 MeV. For 2.6 MeV gamma rays the gain in computing time over standard Geant4 is 400 for single-site and 1600 for double-site events. It grows with the self-shielding of the fiducial volume, which is larger in larger detectors, and with the depth inside the fiducial volume, where the standard simulation gives no events. For neutrons the gain is about 4 to 6 for the whole fiducial volume and grows with depth in the same way.",
+    "source": "arXiv",
+    "category": "physics.ins-det",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.08792v1",
+    "published": "2026-12-05",
+    "score": 22,
+    "matched": [
+     "cryostat",
+     "monte carlo simulation",
+     "monte carlo"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
     "id": "arxiv:2612.06829",
     "title": "Auxiliary-Field Quantum Monte Carlo with Correlated Variational Trial Wave Functions: Symmetry Projection, Benchmarks, and Analysis",
     "authors": "Zixiang Lu, Zhuboyan Guo, Zhi-Yu Xiao, Shiwei Zhang",
@@ -2639,6 +2733,29 @@
      "monte carlo simulation",
      "monte carlo",
      "first-principles"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.08969",
+    "title": "Entropic and thermoelastic reorganization across strain-driven chirality inversion in skyrmion textures",
+    "authors": "Bastian Castorene, Martin HvE Groves, Francisco J. Pe\u00f1a, Tom\u00e1s A. Escalante-Varela, Gonzalo dos Santos, H. Diego Rosales, F. A. G\u00f3mez Albarrac\u00edn, Eduardo Bringa, Patricio Vargas",
+    "abstract": "We investigate the macroscopic thermodynamic signatures of strain-driven chirality inversion in a chiral Kagome magnet. Using spin-lattice and Monte Carlo simulations, we show that tensile strain induces a localized entropy enhancement that closely tracks the topological crossover from skyrmion to antiskyrmion and umbrella-like textures. The specific heat resolves this entropic gain into a single ridge of enhanced response that follows the crossover and shifts to higher temperatures as the tensile strain increases, indicating that it originates from strong configurational reweighting rather than trivial thermal broadening. Additionally, the free-energy curvature reveals an entropically renormalized thermoelastic stiffness, causing the mechanical hierarchy of distinct strain sectors to invert with temperature. Ultimately, our results demonstrate that bulk thermodynamics provides a highly sensitive, practical probe for emergent strain-driven thermoelasticity and topological reorganization in chiral magnetic systems.",
+    "source": "arXiv",
+    "category": "cond-mat.stat-mech",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.08969v1",
+    "published": "2026-12-05",
+    "score": 21,
+    "matched": [
+     "kagome",
+     "specific heat",
+     "strain",
+     "monte carlo simulation",
+     "monte carlo",
+     "skyrmion",
+     "topological"
     ],
     "watched": [],
     "featured": false
@@ -2857,45 +2974,6 @@
      "molecular dynamics",
      "first-principles",
      "moir"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "arxiv:2612.02188",
-    "title": "Multicanonical Monte Carlo ensemble growth of atomistic peptide chains",
-    "authors": "Graziano Vernizzi, Adam K. Nijhawan, Kevin L. Kohlstedt",
-    "abstract": "We extend the multicanonical Monte Carlo ensemble-growth method presented in [Phys. Rev. E 101, 021301(R) (2020)] to atomistically resolved peptide chains in continuous three-dimensional space. Molecular conformations are generated through successive amino acid addition, sampling residue-specific rotational degrees of freedom while preserving prescribed molecular geometry. At each stage of growth, a population of chains of equal length is constructed through a stochastic replication procedure designed to produce a flat population histogram in the joint space of energy and a structural coordinate. The resulting joint density of states provides access to both thermodynamic and structural properties over a range of temperatures through standard Boltzmann reweighting, without requiring separate simulations at each temperature. We also develop a cooperative implementation in which multiple processes contribute to the estimation of a common density of states and the construction of a shared molecular ensemble. The proposed method thus combines atomistic molecular modeling with the advantages of nondynamical, multicanonical ensemble-growth sampling within a unified statistical-mechanical framework.",
-    "source": "arXiv",
-    "category": "cond-mat.stat-mech",
-    "kind": "arxiv",
-    "url": "https://arxiv.org/abs/2612.02188v1",
-    "published": "2026-12-01",
-    "score": 9,
-    "matched": [
-     "modeling",
-     "monte carlo"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "doi:10.1063/5.0346265",
-    "title": "Giant tunneling electroresistance in a two-dimensional NbSe2/Ga2O3 ferroelectric tunnel junction: A first-principles study",
-    "authors": "Wenjie Li, Luoling Zhong, Zhenkun Tang, Liemao Cao",
-    "abstract": "Two-dimensional (2D) ferroelectric materials offer a promising route to overcome the critical thickness limitation in conventional ferroelectric tunnel junctions (FTJs). Here, using first-principles density functional theory combined with non-equilibrium Green's function calculations, we design a vertical van der Waals heterostructure composed of metallic 2D NbSe2 as electrodes and ferroelectric semiconductor 2D Ga2O3 as the tunneling barrier. We systematically investigate the electronic structure and transport properties of the NbSe2/Ga2O3 heterojunction. Our results reveal that switching the ferroelectric polarization direction of Ga2O3 enables a reversible transition between Ohmic and Schottky contacts at the interface. Remarkably, the resulting 2D FTJ exhibits an ultrahigh tunneling electroresistance (TER) ratio of up to 108% (\u223c2.1 nm). The TER ratio increases with barrier thickness, reaching 5.24 \u00d71011% for 5.3 nm. Further analysis shows that polarization reversal modulates the interfacial charge redistribution and local density of states, effectively switching the tunneling channel \u201con\u201d and \u201coff.\u201d This work provides a general mechanism for designing 2D FTJs with giant TER effects.",
-    "source": "Applied Physics Letters",
-    "category": "",
-    "kind": "journal",
-    "url": "https://doi.org/10.1063/5.0346265",
-    "published": "2026-12-01",
-    "score": 9,
-    "matched": [
-     "non-equilibrium",
-     "heterostructure",
-     "interfacial",
-     "first-principles",
-     "density functional"
     ],
     "watched": [],
     "featured": false
